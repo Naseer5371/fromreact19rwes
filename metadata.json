@@ -1,0 +1,7 @@
+{
+  "name": "RWES School Manager",
+  "description": "Offline-first School Management System for The Right-Way Education System",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
